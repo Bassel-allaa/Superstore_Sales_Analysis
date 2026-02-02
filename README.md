@@ -2,7 +2,7 @@
 
 A comprehensive Excel-based analytics dashboard showcasing advanced data analysis, visualization, and formula techniques using retail superstore data.
 
-##CB  Table of Contents
+## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Workbook Structure](#workbook-structure)
